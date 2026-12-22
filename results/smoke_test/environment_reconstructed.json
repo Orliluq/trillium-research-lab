@@ -1,0 +1,54 @@
+{
+  "artifact_provenance": "reconstructed_from_terminal_output_shared_in_conversation",
+  "original_tpu_generated_environment_json_recovered": false,
+  "note": "This is a reconstruction of the fields explicitly visible in the terminal output. Unknown values from the original environment.json (for example platform.platform()) are intentionally omitted.",
+  "project_id": "gdp-event-7l2ckc",
+  "hardware": {
+    "resource_name": "research-v5e-spot-dallas",
+    "generation": "v5e",
+    "accelerator_type": "v5litepod-1",
+    "zone": "us-south1-a",
+    "runtime_version": "v2-alpha-tpuv5-lite",
+    "scheduling": "spot",
+    "device_count": 1,
+    "device_string": "TPU_0(process=0,(0,0,0,0))",
+    "state_observed_before_experiment": "READY"
+  },
+  "python": "3.10.12",
+  "jax": "0.6.2",
+  "jaxlib": "0.6.2",
+  "flax": "0.10.2",
+  "optax": "0.2.4",
+  "numpy": "2.2.6",
+  "backend": "tpu",
+  "devices": [
+    "TPU_0(process=0,(0,0,0,0))"
+  ],
+  "parameter_count": 421634,
+  "model": {
+    "architecture": "Transformer Encoder",
+    "layers": 2,
+    "hidden_dimension": 128,
+    "attention_heads": 4,
+    "sequence_length": 64,
+    "vocabulary_size": 128,
+    "classes": 2
+  },
+  "dataset": {
+    "type": "synthetic_marker_detection",
+    "seed_train": 2026,
+    "seed_test": 2027,
+    "seed_model": 42,
+    "note": "Training batches sampled using NumPy generator initialized with seed + 100.",
+    "train_samples": 256,
+    "test_samples": 128
+  },
+  "timestamp_utc": "2026-12-22T02:04:08.239363+00:00",
+  "arguments": {
+    "batch_size": 16,
+    "warmup_steps": 2,
+    "steps": 3,
+    "train_samples": 256,
+    "test_samples": 128
+  }
+}

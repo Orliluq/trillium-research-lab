@@ -1,0 +1,3 @@
+compute_precision,batch_size,warmup_steps,measured_steps,warmup_and_compile_seconds,measured_training_seconds,seconds_per_step,samples_per_second,last_training_loss,parameter_count,accuracy,precision,recall,f1,confusion_matrix,timestamp_utc,backend,device_count
+fp32,16,2,3,1.995424827000079,0.004360729999916657,0.0014535766666388856,11007.331341522493,0.6317476034164429,421634,0.5,0.0,0.0,0.0,"{""tn"":64,""fp"":0,""fn"":64,""tp"":0}",2026-12-22T02:04:08.239363+00:00,tpu,1
+bf16,16,2,3,2.000385437000091,0.004356410000013966,0.001452136666671322,11018.246675553062,0.6318010091781616,421634,0.5,0.0,0.0,0.0,"{""tn"":64,""fp"":0,""fn"":64,""tp"":0}",2026-12-22T02:04:08.239363+00:00,tpu,1

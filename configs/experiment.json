@@ -1,0 +1,40 @@
+{
+  "project_id": "gdp-event-7l2ckc",
+  "preferred_region": "us-south1",
+  "preferred_zone": "us-south1-a",
+  "machine_type": "v5litepod-1",
+  "tpu_generation": "v5e",
+  "chips": 1,
+  "budget_usd_absolute": 5.0,
+  "research_question": "How does compute precision (FP32 vs BF16) affect throughput and validation quality for a small Transformer encoder on a single TPU v5e chip?",
+  "model": {
+    "architecture": "Transformer Encoder",
+    "layers": 2,
+    "hidden_dimension": 128,
+    "attention_heads": 4,
+    "sequence_length": 64,
+    "vocabulary_size": 128
+  },
+  "benchmark": {
+    "batch_size": 32,
+    "warmup_steps": 8,
+    "measured_steps": 60,
+    "train_samples": 2048,
+    "test_samples": 512,
+    "seeds": [
+      2026,
+      2027,
+      42
+    ]
+  },
+  "safety": {
+    "create_tpu_automatically": false,
+    "require_tpu_backend_before_training": true,
+    "stop_before_budget_exhaustion": true,
+    "manual_billing_monitoring_required": true,
+    "budget_is_hard_cap": false
+  },
+  "accelerator_type": "v5litepod-1",
+  "runtime_version": "v2-alpha-tpuv5-lite",
+  "scheduling": "spot"
+}

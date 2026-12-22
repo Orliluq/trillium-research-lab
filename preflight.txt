@@ -1,0 +1,30 @@
+
+== Set project ==
+gdp-event-7l2ckc
+
+== Enable APIs required for quota inspection and TPU provisioning (no VM created) ==
+
+== Billing link (does not reveal promotional credit balance or scope) ==
+billingAccountName: billingAccounts/014C61-C089AC-987E9B
+billingEnabled: true
+name: projects/gdp-event-7l2ckc/billingInfo
+projectId: gdp-event-7l2ckc
+
+== Compute Engine API ==
+NAME: projects/1008299228100/services/compute.googleapis.com
+TITLE: 
+
+== v6e machine type visible in selected zone ==
+NAME: ct6e-standard-1t
+ZONE: southamerica-west1-a
+
+== Regional TPU v6e quota metadata (CT6E) ==
+CT6E region=southamerica-west1 family=CT6E quota_limit=16
+
+== GPU global quota (diagnostic only; TPU quota is separate) ==
+GPU global quota metadata: GPUs (all regions)
+
+== Existing instance with the proposed name ==
+
+Preflight finished. No TPU VM or other compute resource was created.
+Promotional credit balance/scope and exact TPU price must still be checked in Billing/Calculator.

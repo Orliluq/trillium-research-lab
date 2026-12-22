@@ -1,0 +1,5 @@
+# Install JAX TPU first using Google's TPU wheel index (see README.md).
+flax>=0.10.2
+optax>=0.2.4
+numpy>=1.26
+matplotlib>=3.8
